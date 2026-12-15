@@ -5,7 +5,7 @@ import 'dart:ui' show ImageFilter, PointerDeviceKind;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import 'contect.dart';
+import 'content.dart';
 import 'parser.dart';
 
 void main() => runApp(const HandbookApp());
